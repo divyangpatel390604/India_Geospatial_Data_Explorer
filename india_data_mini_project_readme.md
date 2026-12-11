@@ -1,4 +1,4 @@
-# India Data Analysis Dashboard (`india-data-mini-projrct`)
+# India Data Analysis Dashboard (`India_Geospatial_Data_Explorer`)
 
 An interactive geospatial data visualization web application built with **Streamlit**, **Pandas**, and **Plotly Express**. This dashboard allows users to explore district-level indicators across India or drill down into specific states on an interactive map.
 
@@ -17,7 +17,7 @@ An interactive geospatial data visualization web application built with **Stream
 ## Project Structure
 
 ```text
-india-data-mini-projrct/
+India_Geospatial_Data_Explorer/
 ├── app.py          # Main Streamlit application script
 ├── india.csv       # Dataset containing State, District, Latitude, Longitude, and numerical indicators
 └── README.md       # Project documentation
